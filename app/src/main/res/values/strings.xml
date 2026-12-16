@@ -19,4 +19,15 @@
     <string name="Budget_mensuel_title">Budget mensuel</string>
     <string name="Budget_mensuel_montant">%1$s € / %2$s €</string>
     <string name="Budget_mensuel_progression">%1$d %% atteint · reste %2$s €</string>
+    <string name="Details">Détails :</string>
+    <string name="Montant">Montant :</string>
+    <string name="Categorie">Catégorie :</string>
+    <string name="Date">Date :</string>
+    <string name="Lieu">Lieu :</string>
+    <string name="Description">Description :</string>
+
+
+
+
+
 </resources>
