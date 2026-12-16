@@ -1,3 +1,22 @@
 <resources>
-    <string name="app_name">projet</string>
+    <string name="app_name">Projet Android Studio Prog. Mobile</string>
+
+    <string name="Bienvenue">Bienvenue, %1$s !</string>
+
+    <string name="Solde_du_compte_msg">Solde du compte</string>
+    <string name="Solde_du_compte">%1$s</string>
+
+    <string name="Liste_des_depenses_title">Liste des dépenses</string>
+    <string name="Depense_item">Dépense #%1$d</string>
+    <string name="Depense_montant">%1$s €</string>
+    <string name="Afficher_plus">Afficher plus →</string>
+
+    <string name="Action_ajouter_depense_categorie">Ajouter la dépense à une catégorie</string>
+    <string name="Action_ajouter_plafond">Ajouter un plafond</string>
+    <string name="Action_modifier_budget_mensuel">Modifier le budget mensuel</string>
+    <string name="Action_ouvrir">Ouvrir</string>
+
+    <string name="Budget_mensuel_title">Budget mensuel</string>
+    <string name="Budget_mensuel_montant">%1$s € / %2$s €</string>
+    <string name="Budget_mensuel_progression">%1$d %% atteint · reste %2$s €</string>
 </resources>
